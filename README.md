@@ -1,4 +1,4 @@
-# GameGit
+# Lelaco
 
 ![Send files across the building or across the country. In the same building they go from PC to PC and never online. In different places they're encrypted all the way, through a meeting point that can't read them.](sharing.png)
 
@@ -6,7 +6,7 @@
 
 Free, for Windows 10 and 11. Alone, with a few friends, or as a studio.
 
-## [Download GameGit 1.2.8](https://github.com/LelacoDev/GameGit-updates/raw/updates/GameGit-Setup.exe)
+## [Download Lelaco 1.2.9](https://github.com/LelacoDev/GameGit-updates/raw/updates/Lelaco-Setup.exe)
 
 ## Two ways to share
 
@@ -36,16 +36,16 @@ One of your PCs holds the shared project, and everyone gets their files from it.
 
 You can switch branches, compare, undo and go back without knowing Git, and all of that works without internet.
 
-![A project's history in GameGit, with branches drawn as a river](river.jpg)
+![A project's history in Lelaco, with branches drawn as a river](river.jpg)
 
 ## What can still use the internet
 
-If you only share inside your building, your files stay on your network. These parts of GameGit can still go online:
+If you only share inside your building, your files stay on your network. These parts of Lelaco can still go online:
 
-- **Updates:** GameGit looks for a new version on GitHub twice a day. Turn it off under **Settings > Updates** and open update files by hand instead.
+- **Updates:** Lelaco looks for a new version on GitHub twice a day. Turn it off under **Settings > Updates** and open update files by hand instead.
 - **The installer:** it downloads Git, Git LFS or Microsoft WebView2 if one is missing. For a PC without internet, install those three first.
 - **What you turn on yourself:** connections over the internet, a project on GitHub, or an AI app. The meeting point sees both internet addresses, when you connect and how much you send, and doesn't save them. An AI app sends what it reads to the company behind it.
-- **Windows:** WebView2, which draws GameGit's window, and Windows Security follow your Windows settings for what they send to Microsoft.
+- **Windows:** WebView2, which draws Lelaco's window, and Windows Security follow your Windows settings for what they send to Microsoft.
 
 [Privacy](Privacy.txt) has the full list.
 
@@ -55,29 +55,29 @@ If you only share inside your building, your files stay on your network. These p
 - Private IPv4 addresses are accepted: 10.x.x.x, 172.16.x.x to 172.31.x.x and 192.168.x.x. Different parts of a building work if your network lets them reach the host's PC. Guest Wi-Fi often blocks that.
 - Between different places, both PCs only connect outward, over HTTPS. No port has to be opened to the internet. All teams share the free server's daily limit.
 - The host's PC has to be on to share. Point its backup folder at another drive.
-- **Try it with a small group first.** GameGit is new. So far it's been used by a small team, and no outside security company has checked it yet.
+- **Try it with a small group first.** Lelaco is new. So far it's been used by a small team, and no outside security company has checked it yet.
 
 ## Install
 
-1. Open **GameGit-Setup.exe** and press **Install**.
+1. Open **Lelaco-Setup.exe** and press **Install**.
 2. Windows may say **Windows protected your PC**, because the installer doesn't have a paid certificate. If you downloaded it from this page, choose **More info**, then **Run anyway**.
-3. Got an invite? In GameGit, choose **Add a project**, then **Join with an invite code**.
+3. Got an invite? In Lelaco, choose **Add a project**, then **Join with an invite code**.
 
-GameGit asks before installing a new version, and refuses anything that isn't signed by its developers. To remove it, use Windows' list of installed apps. Your projects stay.
+Lelaco asks before installing a new version, and refuses anything that isn't signed by its developers. To remove it, use Windows' list of installed apps. Your projects stay.
 
-By installing GameGit you agree to its [license](License.txt).
+By installing Lelaco you agree to its [license](License.txt).
 
-## Support GameGit
+## Support Lelaco
 
-GameGit is free, and its maker pays for it. [Donations](https://ko-fi.com/lelaco) help pay for a security check by someone independent, and for connecting between different places. You get nothing extra for it.
+Lelaco is free, and its maker pays for it. [Donations](https://ko-fi.com/lelaco) help pay for a security check by someone independent, and for connecting between different places. You get nothing extra for it.
 
-GameGit's code is private. If you check software for security, or think the code should be public, [you can ask](https://github.com/LelacoDev/GameGit-updates/issues). Everyone can read what you write there.
+Lelaco's code is private. If you check software for security, or think the code should be public, [you can ask](https://github.com/LelacoDev/GameGit-updates/issues). Everyone can read what you write there.
 
 <details><summary>Check your download</summary>
 
-SHA-256 of GameGit-Setup.exe 1.2.8:
+SHA-256 of Lelaco-Setup.exe 1.2.9:
 
-`00dd09995ebaf5b674ecc7b9311689e0bcf4cd19e56636235879c410d62239d1`
+`8f70d541272580367f529e67883c575d1ae32a829cc8081bb9f81cfca455d3fa`
 
-GameGit.ggup is the update package that GameGit downloads by itself.
+GameGit.ggup is the update package that Lelaco downloads by itself.
 </details>
